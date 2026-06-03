@@ -1,0 +1,12 @@
+{
+  "name": "dongee-helloworld",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

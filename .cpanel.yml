@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/wparra/repositories/helloworld
+    - /bin/bash -c 'cd $DEPLOYPATH && source /home/wparra/nodevenv/repositories/helloworld/20/bin/activate && npm install --omit=dev'
+    - /bin/bash -c 'cd $DEPLOYPATH && mkdir -p tmp && touch tmp/restart.txt'

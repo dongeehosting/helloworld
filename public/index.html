@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hola Mundo - Dongee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <main class="card">
+    <img
+      src="https://www.dongee.com/wp-content/uploads/Dongee-negro.png"
+      alt="Dongee"
+      class="logo"
+    >
+    <h1>¡Hola Mundo!</h1>
+    <p class="subtitle">Express + Node.js corriendo en cPanel</p>
+
+    <button class="btn" onclick="callApi()">Llamar API /api/saludo</button>
+
+    <div id="response" class="response" style="display:none">
+      <div class="response-header">Respuesta del Backend</div>
+      <pre id="response-body"></pre>
+    </div>
+
+    <div class="stack">
+      <span class="tag">Express</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">cPanel</span>
+    </div>
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
